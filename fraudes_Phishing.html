@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="fraudes_Phishing.css">
+  <title>Vaulty+ - Phishing</title>
+  <link rel="icon" href="img/logo_vaulty+.png" type="image/png">
+</head>
+<body>
+
+  <!-- HEADER -->
+    <header id="header">
+        <div class="header-content">
+            <!-- Logo y Boton de reguistro -->
+            <div class="logo">
+                <div class="logo-icon"><img src="img/logo_vaulty+.png"></div>
+                <span>Vaulty+</span>
+            </div>
+
+           <!-- Navegación -->
+           <nav>
+             <a href="index.html" data-es="Inicio" data-en="Home">Inicio</a>
+
+             <div class="nav-item dropdown">
+                 <a href="finanzas.html" class="active" data-es="Finanzas Panamá" data-en="Panama's Finances">
+                   Finanzas Panamá </a>
+                 <ul class="dropdown-menu">
+                     <li><a href="finanzas_fraudes.html" data-es="Fraudes" data-en="Frauds">Fraudes</a></li>
+                     <li><a href="finanzas_impuestos.html" data-es="Impuestos" data-en="Taxes">Impuestos</a></li>
+                     <li><a href="finanzas_seguro.html" data-es="Seguro Social" data-en="Social Security">Seguro Social</a></li>
+                     <li><a href="finanzas_prestamos.html" data-es="Prestamos personales" data-en="Personal Loans">Prestamos</a>
+                 </ul>
+             </div>
+
+             <div class="nav-item dropdown">
+                  <a href="aprende.html" data-es="Aprende" data-en="Learn">
+                     Aprende</a>
+                  <ul class="dropdown-menu">
+                     <li><a href="aprende_glosario.html" data-es="Glosarios" data-en="Glossary">Glosario</a></li>
+                     <li><a href="aprende_podcast.html" data-es="Podcast" data-en="Podcast">Podcast</a></li>
+                     <li><a href="aprende_juegos.html" data-es="Juegos" data-en="Games">Juegos</a></li>
+                     <li><a href="aprende_monedas.html" data-es="Monedas" data-en="Coins">Monedas</a></li>
+                  </ul>
+             </div>
+
+             <div class="nav-item dropdown">
+                 <a href="ATM.html" data-es="ATM" data-en="ATM">
+                    ATM </a>
+             </div>
+         </nav>
+
+            <!-- Selector de idioma -->
+            <div class="nav-right">
+                <div class="language-switcher">
+                    <img src="img/spain.png" alt="ES" title="Español" onclick="setLang('es')" />
+                    <img src="img/ingles.png" alt="EN" title="English" onclick="setLang('en')" />
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+ <!-- HERO — sección principal de phishing (incluye botón de regreso) -->
+<section class="hero-fraudes-phishing">
+  <div class="hero-fraudes-phishing-content">
+
+    <!-- BOTÓN DE REGRESO dentro del hero -->
+    <div class="volver-container">
+      <a href="finanzas_fraudes.html" class="btn-volver">
+          <span class="flecha" aria-hidden="true">←</span>
+          <span data-es="Volver a fraudes" data-en="Back to frauds">Volver a fraudes</span>
+      </a>
+    </div>
+
+    <!-- Fila: texto + imagen -->
+    <div class="hero-body">
+
+      <div class="phishing-text">
+        <h1>
+             <span class="accent"
+                data-es="Phishing"
+                data-en="Phishing">Phishing
+            </span>
+            <span data-es="No muerdas el anzuelo" data-en="Don't take the bait">No muerdas el anzuelo</span>
+        </h1>
+
+        <p
+          data-es="El phishing es una técnica de fraude digital utilizada por ciberdelincuentes para engañar a las personas y obtener información confidencial, como contraseñas, datos bancarios, números de tarjetas de crédito o información personal."
+          data-en="Phishing is a digital fraud technique used by cybercriminals to trick individuals into revealing sensitive information, such as passwords, banking details, credit card numbers, or personal data.">
+          El phishing es una técnica de fraude digital utilizada por ciberdelincuentes para engañar a las personas y obtener información confidencial, como contraseñas, datos bancarios, números de tarjetas de crédito o información personal.
+        </p>
+
+        <p
+           data-es="Los atacantes suelen hacerse pasar por bancos, empresas reconocidas o instituciones confiables para generar confianza y lograr que las víctimas compartan sus datos."
+           data-en="Attackers often pose as banks, well-known companies, or trusted institutions to build trust and get victims to share their information.">
+          Los atacantes suelen hacerse pasar por bancos, empresas reconocidas o instituciones confiables para generar confianza y lograr que las víctimas compartan sus datos.
+        </p>
+      </div>
+
+      <!-- Imagen derecha -->
+      <div class="phishing-image">
+        <img src="img/phishing.png" alt="Alerta de phishing">
+      </div>
+
+    </div><!-- /hero-body -->
+
+  </div>
+</section>
+
+<!-- TARJETAS — tipos de phishing -->
+<section class="cards-section">
+  <div class="cards-grid">
+
+    <div class="card">
+      <h3 data-es="Suplantan identidades" data-en="They impersonate trusted identities">Suplantan identidades</h3>
+      <p
+        data-es="Los atacantes se hacen pasar por bancos, empresas, instituciones gubernamentales o plataformas conocidas para parecer legítimos."
+        data-en="Attackers impersonate banks, companies, government institutions, or well-known platforms to appear legitimate.">
+        Los atacantes se hacen pasar por bancos, empresas, instituciones gubernamentales o plataformas conocidas para parecer legítimos.
+     </p>
+    </div>
+
+    <div class="card">
+      <h3 data-es="Engañan y manipulan" data-en="Deceive and manipulate">Engañan y manipulan</h3>
+      <p
+        data-es="Utilizan mensajes alarmantes, promociones atractivas o solicitudes urgentes para que la víctima actúe rápidamente sin verificar la información."
+        data-en="Attackers use alarming messages, attractive offers, or urgent requests to pressure victims into acting quickly without verifying the information.">
+        Utilizan mensajes alarmantes, promociones atractivas o solicitudes urgentes para que la víctima actúe rápidamente sin verificar la información.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 data-es="Buscan obtener dinero" data-en="They seek to obtain money">Buscan obtener dinero</h3>
+      <p
+        data-es="Con la información obtenida pueden realizar compras, transferencias, préstamos fraudulentos o incluso vender los datos robados."
+        data-en="With the information obtained, they can make purchases, transfers, fraudulent loans, or even sell the stolen data.">
+        Con la información obtenida pueden realizar compras, transferencias, préstamos fraudulentos o incluso vender los datos robados.
+      </p>
+    </div>
+  </div>
+</section>
+
+ <!--ALERTAS — Señales de alerta-->
+  <section class="alertas-section">
+    <img src="img/señales_alerta.png" alt="Fondo señales de alerta" class="alerta-bg-img">
+    <div class="alerta-overlay"></div>
+    <div class="alerta-container">
+
+      <h2 data-es="Señales de alerta"
+          data-en="Warning Signs">
+         Señales de alerta
+      </h2>
+
+      <!-- Remitente sospechoso -->
+      <div class="alerta-box">
+        <div class="alerta-titulo">
+          <h3 data-es="Remitente sospechoso:" data-en="Suspicious Sender:">Remitente sospechoso:</h3>
+          <p data-es="Los ciberdelincuentes suelen utilizar direcciones de correo que parecen legítimas a primera vista, pero contienen pequeñas modificaciones difíciles de notar. Su objetivo es hacer creer a la víctima que el mensaje proviene de una empresa o institución confiable."
+             data-en="Cybercriminals often use email addresses that appear legitimate at first glance but contain small modifications that are difficult to notice. Their goal is to make the victim believe that the message comes from a trusted company or institution.">
+             Los ciberdelincuentes suelen utilizar direcciones de correo que parecen legítimas a primera vista, pero contienen pequeñas modificaciones difíciles de notar. Su objetivo es hacer creer a la víctima que el mensaje proviene de una empresa o institución confiable.
+          </p>
+        </div>
+      </div>
+
+      <!-- Mensajes urgentes -->
+       <div class="alerta-box">
+        <div class="alerta-titulo">
+          <h3 data-es="Mensajes urgentes:" data-en="Urgent Messages:">Mensajes urgentes:</h3>
+          <p data-es="Los atacantes intentan generar miedo o presión para que actúes rápidamente sin pensar. Cuando una persona siente urgencia, es más probable que tome decisiones impulsivas."
+             data-en="Attackers try to create fear or pressure so that you act quickly without thinking. When a person feels a sense of urgency, they are more likely to make impulsive decisions.">
+             Los atacantes intentan generar miedo o presión para que actúes rápidamente sin pensar. Cuando una persona siente urgencia, es más probable que tome decisiones impulsivas.
+          </p>
+        </div>
+      </div>
+
+      <!-- Enlaces extraños -->
+       <div class="alerta-box">
+        <div class="alerta-titulo">
+          <h3 data-es="Enlaces extraños:" data-en="Suspicious Links:">Enlaces extraños:</h3>
+          <p data-es="Muchos ataques de phishing utilizan enlaces que parecen reales, pero llevan a páginas falsas diseñadas para robar información."
+             data-en="Many phishing attacks use links that appear legitimate but lead to fake websites designed to steal information.">
+             Muchos ataques de phishing utilizan enlaces que parecen reales, pero llevan a páginas falsas diseñadas para robar información.
+          </p>
+        </div>
+      </div>
+
+      <!-- Solicitan información personal -->
+       <div class="alerta-box">
+        <div class="alerta-titulo">
+          <h3 data-es="Solicitan información personal:" data-en="Request Personal Information:">Solicitan información personal:</h3>
+          <p data-es="Las empresas legítimas generalmente no solicitan contraseñas, códigos de verificación o datos bancarios a través de correos electrónicos o mensajes."
+             data-en="Legitimate companies generally do not request passwords, verification codes, or banking information through emails or messages.">
+             Las empresas legítimas generalmente no solicitan contraseñas, códigos de verificación o datos bancarios a través de correos electrónicos o mensajes.
+          </p>
+        </div>
+      </div>
+
+      <!-- Errores de ortografía y redacción -->
+       <div class="alerta-box">
+        <div class="alerta-titulo">
+          <h3 data-es="Errores de ortografía y redacción:" data-en="Spelling and Grammar Errors:">Errores de ortografía y redacción:</h3>
+          <p data-es="Muchos mensajes fraudulentos son creados rápidamente o traducidos automáticamente, por lo que suelen contener errores evidentes."
+             data-en="Many fraudulent messages are created quickly or translated automatically, which is why they often contain obvious spelling and grammar mistakes.">
+             Muchos mensajes fraudulentos son creados rápidamente o traducidos automáticamente, por lo que suelen contener errores evidentes.
+          </p>
+        </div>
+      </div>
+
+      <!-- Ofertas demasiado buenas para ser verdad -->
+       <div class="alerta-box">
+        <div class="alerta-titulo">
+          <h3 data-es="Ofertas demasiado buenas para ser verdad:" data-en="Offers Too Good to Be True:">Ofertas demasiado buenas para ser verdad:</h3>
+          <p data-es="Los estafadores saben que las personas se sienten atraídas por regalos y promociones extraordinarias."
+             data-en="Scammers know that people are attracted to extraordinary gifts and promotions.">
+             Los estafadores saben que las personas se sienten atraídas por regalos y promociones extraordinarias.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-top-inner">
+
+                <div class="footer-brand">
+                    <h2>
+                        <span data-es="SECURE YOUR MONEY," data-en="SECURE YOUR MONEY,">SECURE YOUR MONEY,</span>
+                        <span class="accent" data-es="UNLOCK YOUR GOALS" data-en="UNLOCK YOUR GOALS">UNLOCK YOUR GOALS</span>
+                    </h2>
+                    <div class="footer-logo">
+                        <img src="img/logo_vaulty+.png" alt="Logo Vaulty+">
+                        <span>Vaulty+</span>
+                    </div>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 data-es="Contáctanos" data-en="Contact us">Contáctanos</h3>
+                    <div class="contact-links">
+                        <a href="#" class="footer-icon" aria-label="GitHub" target="_blank" rel="noopener">
+                            <img src="iconos/github.png" alt="GitHub">
+                        </a>
+                        <a href="mailto:info@vaultyplus.com" class="footer-icon" aria-label="Correo">
+                            <img src="iconos/correo.png" alt="Correo">
+                        </a>
+                        <a href="#" class="footer-icon" aria-label="Facebook" target="_blank" rel="noopener">
+                            <img src="iconos/facebook.png" alt="Facebook">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright" data-es="© 2026 Vaulty+ - Todos los derechos reservados." data-en="© 2026 Vaulty+ - All rights reserved.">
+                © 2026 Vaulty+ - Todos los derechos reservados.
+            </p>
+        </div>
+  </footer>
+
+
+
+  <!-- ASISTENTE -->
+    <div id="asistente">
+
+        <!-- CHAT -->
+        <div id="chat">
+
+            <div id="chat-header">
+                <img src="img/Aguilita.png" alt="Strix">
+                <div class="titulo">Strix<small>Asistente financiero</small></div>
+                <button id="cerrar-chat" aria-label="Cerrar">&times;</button>
+            </div>
+
+            <div id="mensajes">
+                <div class="respuesta bienvenida">
+                    ¡Hola! <br>
+                    Soy Strix. Selecciona una pregunta.
+                </div>
+            </div>
+
+            <div id="preguntas"></div>
+
+        </div>
+
+        <!-- BOTON CIRCULAR FLOTANTE -->
+        <div id="strix-btn">
+            <span class="punto-activo"></span>
+            <img src="img/Aguilita.png" alt="Strix" id="strix">
+        </div>
+
+    </div>
+
+    <script src="fraudes_Phishing.js"></script>
+
+</body>
+</html>

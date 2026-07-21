@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="finanzas_prestamos.css">
+    <title>Vaulty+ - Prestamos Personales</title>
+    <link rel="icon" href="img/logo_vaulty+.png" type="image/png">
+
+</head>
+<body>
+    <!-- HEADER -->
+    <header id="header">
+        <div class="header-content">
+            <!-- Logo o -->
+            <div class="logo">
+                <div class="logo-icon"><img src="img/logo_vaulty+.png"></div>
+                <span>Vaulty+</span>
+            </div>
+
+           <!-- Navegación -->
+           <nav>
+             <a href="index.html"  data-es="Inicio" data-en="Home">Inicio</a>
+
+             <div class="nav-item dropdown">
+                 <a href="finanzas.html" class="active" data-es="Finanzas Panamá" data-en="Panama's financial sector">
+                   Finanzas Panamá </a>
+                 <ul class="dropdown-menu">
+                     <li><a href="finanzas_fraudes.html" data-es="Fraudes" data-en="Frauds">Fraudes</a></li>
+                     <li><a href="finanzas_impuestos.html" data-es="Impuestos" data-en="Taxes">Impuestos</a></li>
+                     <li><a href="finanzas_seguro.html" data-es="Seguro Social" data-en="Social Security">Seguro Social</a></li>
+                     <li><a href="finanzas_prestamos.html" class="active" data-es="Prestamos personales" data-en="Personal Loans">Prestamos personales</a></li>
+                 </ul>
+             </div>
+
+             <div class="nav-item dropdown">
+                 <a href="aprende.html" data-es="Aprende" data-en="Learn">Aprende</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="aprende_glosario.html" data-es="Glosarios" data-en="Glossary">Glosario</a></li>
+                        <li><a href="aprende_podcast.html" data-es="Podcast" data-en="Podcast">Podcast</a></li>
+                        <li><a href="aprende_juegos.html" data-es="Juegos" data-en="Games">Juegos</a></li>
+                        <li><a href="aprende_monedas.html" data-es="Monedas" data-en="Coins">Monedas</a></li>
+                    </ul>
+             </div>
+
+             <div class="nav-item">
+                    <a href="ATM.html" data-es="ATM" data-en="ATM">ATM</a>
+                </div>
+         </nav>
+
+            <!-- Selector de idioma -->
+            <div class="nav-right">
+                <div class="language-switcher">
+                    <img src="img/spain.png" alt="ES" title="Español" onclick="setLang('es')" />
+                    <img src="img/ingles.png" alt="EN" title="English" onclick="setLang('en')" />
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="loans-hero">
+            <div class="loans-title">
+                <h1>
+                    <span data-es="PRESTAMOS" data-en="LOANS">PRESTAMOS</span>
+                    <span data-es="PERSONALES" data-en="PERSONAL">PERSONALES</span>
+                </h1>
+
+                <p data-es="TODO LO QUE NECESITAS SABER PARA TOMAR LA MEJOR DECISION"
+                   data-en="EVERYTHING YOU NEED TO KNOW TO MAKE THE BEST DECISION">
+                    TODO LO QUE NECESITAS SABER PARA TOMAR LA MEJOR DECISION
+                </p>
+            </div>
+
+            <article class="loan-info-card">
+                <h2 data-es="&iquest;QU&Eacute; ES UN PR&Eacute;STAMO PERSONAL?" data-en="WHAT IS A PERSONAL LOAN?">
+                    &iquest;QU&Eacute; ES UN PR&Eacute;STAMO PERSONAL?
+                </h2>
+
+                <p data-es="Un pr&eacute;stamo personal es una operaci&oacute;n financiera mediante la cual una entidad bancaria o financiera entrega una cantidad de dinero a una persona, quien se compromete a devolverlo en un plazo determinado junto con los intereses y cargos establecidos en el contrato."
+                   data-en="A personal loan is a financial operation where a bank or financial institution gives money to a person, who agrees to pay it back within a set term along with the interest and fees established in the contract.">
+                    Un pr&eacute;stamo personal es una operaci&oacute;n financiera mediante la cual una entidad bancaria o financiera entrega una cantidad de dinero a una persona, quien se compromete a devolverlo en un plazo determinado junto con los intereses y cargos establecidos en el contrato.
+                </p>
+            </article>
+        </section>
+         
+                
+         <section class="prestamos-uso">
+    <div class="prestamos-hero">
+        <img src="img/Interrogacion.png" alt="Fondo de interrogación" class="imagen-fondo">
+
+        <h1>¿Para qué puedo<br>utilizarlos?</h1>
+
+        <div class="prestamos-cuadro">
+            <h2>Los préstamos personales pueden utilizarse para:</h2>
+            <ul>
+                <li>Estudios y educación.</li>
+                <li>Gastos médicos.</li>
+                <li>Remodelación del hogar.</li>
+                <li>Viajes.</li>
+                <li>Consolidación de deudas.</li>
+                <li>Eventos especiales.</li>
+                <li>Emergencias financieras.</li>
+                <li>Inversiones o emprendimientos.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="beneficios">
+        <div class="beneficios-titulo">
+            
+            <img src="img/beneficios.png" alt="Imagen de beneficios" class="imagen-beneficios">
+        </div>
+
+        <ul class="beneficios-lista">
+            <li>Aprobación rápida.</li>
+            <li>Desembolso en poco tiempo.</li>
+            <li>Cuotas mensuales fijas.</li>
+            <li>Montos adaptados a las necesidades<br>del cliente.</li>
+            <li>Flexibilidad en los plazos de pago.</li>
+        </ul>
+
+        <ul class="beneficios-lista beneficios-derecha">
+            <li>No siempre requieren fiador.</li>
+            <li>Posibilidad de consolidar deudas en un solo<br>pago.</li>
+        </ul>
+    </div>
+    </section>
+    
+
+<section class="loan-topics" aria-label="Temas de préstamos personales">
+
+    <a class="topic-card" tabindex="0" href="prestamos_como_elegir.html">
+        <img
+            src="img/Manejo-de-money.png"
+            alt=""
+            class="topic-card-image"
+        >
+
+        <h2
+            data-es="Cómo elegir el mejor préstamo"
+            data-en="How to choose the best loan"
+        >
+            Cómo elegir el mejor préstamo
+        </h2>
+    </a>
+
+    <a class="topic-card" tabindex="0" href="prestamos_riesgos.html">
+        <img
+            src="img/Frustracion.png"
+            alt=""
+            class="topic-card-image"
+        >
+
+        <h2
+            data-es="Riesgos del sobreendeudamiento"
+            data-en="Risks of over-indebtedness"
+        >
+            Riesgos del sobreendeudamiento
+        </h2>
+    </a>
+
+    <a class="topic-card" tabindex="0" href="prestamos_tipos.html">
+        <img
+            src="img/Money.png"
+            alt=""
+            class="topic-card-image"
+        >
+
+        <h2
+            data-es="Tipos de préstamos personales"
+            data-en="Types of personal loans"
+        >
+            Tipos de préstamos personales
+        </h2>
+    </a>
+
+</section>
+
+        <!-- =========================================
+     SECCIÓN DE BANCOS
+========================================== -->
+<section class="bancos-section">
+
+<img class="bancos-fondo" src="img/fondo-bancos.png" alt="" aria-hidden="true">
+
+  <!-- Contenedor de las tarjetas -->
+  <div class="bancos-contenedor">
+
+    <!-- Tarjeta: Global Bank -->
+    <article class="banco-card" tabindex="0">
+      <img
+        src="img/global-bank.jpg"
+        alt="Edificio de Global Bank"
+      >
+
+      <div class="banco-overlay">
+        <button
+          class="banco-boton"
+          type="button"
+          data-banco="Global Bank"
+        >
+          
+          <a href="https://www.globalbank.com.pa/" target="_blank" rel="noopener" class="global-banc-link" data-es="Mas Información" data-en="More Information">Visitar sitio web</a>
+        </button>
+        
+        <span class="banco-barra" aria-hidden="true"></span>
+      </div>
+    </article>
+
+
+    <!-- Tarjeta: Banistmo -->
+    <article class="banco-card" tabindex="0">
+      <img
+        src="img/banistmo.jpg"
+        alt="Edificio de Banistmo"
+      >
+
+      <div class="banco-overlay">
+        <button
+          class="banco-boton"
+          type="button"
+          data-banco="Banistmo"
+        >
+          <a href="https://www.banistmo.com/" target="_blank" rel="noopener" class="banistmo-link" data-es="Mas Información" data-en="More Information">Visitar sitio web</a> 
+        </button>
+
+        <span class="banco-barra" aria-hidden="true"></span>
+      </div>
+    </article>
+
+
+    <!-- Tarjeta: Banco General -->
+    <article class="banco-card" tabindex="0">
+      <img
+        src="img/banco-general.jpg"
+        alt="Edificio de Banco General"
+      >
+
+      <div class="banco-overlay">
+        <button
+          class="banco-boton"
+          type="button"
+          data-banco="Banco General"
+        >
+        <a href="https://www.bgeneral.com/" target="_blank" rel="noopener" class="banco-general-link" data-es="Mas Información" data-en="More Information">Visitar sitio web</a>
+        </button>
+
+        <span class="banco-barra" aria-hidden="true"></span>
+      </div>
+    </article>
+
+
+    <!-- Tarjeta: Caja de Ahorros -->
+    <article class="banco-card" tabindex="0">
+      <img
+        src="img/Cajadeahorros.png"
+        alt="Edificio de Caja de Ahorros"
+        loading="lazy"
+      >
+
+      <div class="banco-overlay">
+        <button
+          class="banco-boton"
+          type="button"
+          data-banco="Caja de Ahorros"
+        >
+          <a href="https://www.cajadeahorros.com/" target="_blank" rel="noopener" class="caja-ahorros-link" data-es="Mas Información" data-en="More Information">Visitar sitio web</a>
+        </button>
+
+        <span class="banco-barra" aria-hidden="true"></span>
+      </div>
+    </article>
+
+
+    <!-- Tarjeta: Bac Credomatic -->
+    <article class="banco-card" tabindex="0">
+      <img
+        src="img/bac-credomatic.png"
+        alt="Edificio de Bac Credomatic"
+        loading="lazy"
+      >
+
+      <div class="banco-overlay">
+        <button
+          class="banco-boton"
+          type="button"
+          data-banco="Bac Credomatic"
+        >
+          <a href="https://www.baccredomatic.com/es-pa" target="_blank" rel="noopener" class="bac-credomatic-link" data-es="Mas Información" data-en="More Information">Visitar sitio web</a>
+        </button>
+
+        <span class="banco-barra" aria-hidden="true"></span>
+      </div>
+    </article>
+
+
+    <!-- Tarjeta: Banco Nacional -->
+    <article class="banco-card" tabindex="0">
+      <img
+        src="img/banco-nacional.png"
+        alt="Edificio de Banco Nacional"
+        loading="lazy"
+      >
+
+      <div class="banco-overlay">
+        <button
+          class="banco-boton"
+          type="button"
+          data-banco="Banco Nacional"
+        >
+          <a href="https://www.banconal.com.pa/" target="_blank" rel="noopener" class="banco-nacional-link" data-es="Mas Información" data-en="More Information">Visitar sitio web</a>
+        </button>
+
+        <span class="banco-barra" aria-hidden="true"></span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+    </main>
+    
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-top-inner">
+
+                <div class="footer-brand">
+                    <h2>
+                        <span data-es="SECURE YOUR MONEY," data-en="SECURE YOUR MONEY,">SECURE YOUR MONEY,</span>
+                        <span class="accent" data-es="UNLOCK YOUR GOALS" data-en="UNLOCK YOUR GOALS">UNLOCK YOUR GOALS</span>
+                    </h2>
+                    <div class="footer-logo">
+                        <img src="img/logo_vaulty+.png" alt="Logo Vaulty+">
+                        <span>Vaulty+</span>
+                    </div>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 data-es="Contáctanos" data-en="Contact us">Contáctanos</h3>
+                    <div class="contact-links">
+                        <a href="https://github.com/Vaulty2027" class="footer-icon" aria-label="GitHub" target="_blank" rel="noopener">
+                            <img src="iconos/github.png" alt="GitHub">
+                        </a>
+                        <a href="mailto:vaultypty@gmail.com" class="footer-icon" aria-label="Correo">
+                            <img src="iconos/correo.png" alt="Correo">
+                        </a>
+                        <a href="https://www.facebook.com/share/1E4h8KaVst/?mibextid=wwXIfr" class="footer-icon" aria-label="Facebook" target="_blank" rel="noopener">
+                            <img src="iconos/facebook.png" alt="Facebook">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright" data-es="© 2026 Vaulty+ - Todos los derechos reservados." data-en="© 2026 Vaulty+ - All rights reserved.">
+                © 2026 Vaulty+ - Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+    
+<script src="finanzas_prestamos.js"></script></section>
+</body>
+</html>
